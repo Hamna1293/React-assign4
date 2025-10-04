@@ -1,0 +1,19 @@
+.home {
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    min-height: 80vh;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .home h2 {
+    color: #222;
+    font-size: 2rem;
+  }
+  
+  .home p {
+    color: #444;
+    font-size: 1.1rem;
+    margin-top: 15px;
+  }
+  
